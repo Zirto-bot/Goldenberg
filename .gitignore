@@ -1,0 +1,26 @@
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor- / IDE-Verzeichnisse
+.vscode/
+.idea/
+*.swp
+
+# Abhängigkeiten
+node_modules/
+__pycache__/
+*.pyc
+
+# Build-Ausgaben
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Umgebungsvariablen / Geheimnisse
+.env
+.env.local
